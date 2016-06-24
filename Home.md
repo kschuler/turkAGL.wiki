@@ -1,4 +1,5 @@
 Welcome to the turkAGL wiki!
+- [What is turkAGL and how can it help you?](#)
 - [Getting started](#)
   - [Create an AWS account]
   - [Become a mechanical turk requester](#)
