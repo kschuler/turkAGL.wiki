@@ -9,7 +9,16 @@ Welcome to the turkAGL wiki!
   - [Setup `psiturkconfig` with psiturk and AWS access keys](#)
   - [Download an experiment template to work from](#)
   - [Modify the psiturk parts of the template](#)
-- [Modify the experiment code with Javascript](#)
+- [Create your actual experiment](#)
+  - [Modify the Javascript and jsPsych parts of the template](#)
+  - [Debug your experiment locally](#)
+- [Run your experiment on a server](#)
+  - [Setting up a Digital Ocean server](#)
+  - [Get psiturk installed and configured on your server](#)
+  - [Upload your experiments to your server](#)
+  - [Testing your experiments in the mTurk sandbox](#)
+  - [Running your experiments](#)
+- [Get your data out of participants.db](#)
 
 
 ad.html
