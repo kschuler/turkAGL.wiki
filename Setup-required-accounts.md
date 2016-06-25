@@ -8,11 +8,13 @@ Before you can run experiments on mechanical turk, you need to:
 Amazon Mechanical Turk is service of Amazon Web Services (AWS).  In order to use any service of AWS, you must create an AWS account. To create an account:
 
 1. Visit [aws.amazon.com](http://aws.amazon.com/) and select the sign-up button.
-2. Follow the online instructions.
+2. Follow the online instructions
 
-**Note: You must use the same email and password for both your AWS account and your Amazon Mechanical Turk requester account**
+**A few Notes:** 
+- You must use the same email and password for both your AWS account and your Amazon Mechanical Turk requester account
+- You can select the "basic (free)" support plan 
 
-AWS has published a very simple video tutorial to walk you through the steps of signing up for an AWS account.
+For more detailed instructions, watch the AWS video on how to create an AWS account here:
 
 [![](https://img.youtube.com/vi/WviHsoz8yHk/0.jpg)](https://www.youtube.com/watch?v=WviHsoz8yHk)
 
