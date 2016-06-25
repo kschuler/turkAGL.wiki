@@ -6,7 +6,7 @@ Before you can run experiments on mechanical turk, you need to:
 
 ## Create an AWS account
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/WviHsoz8yHk" frameborder="0" allowfullscreen></iframe>
+[![](https://img.youtube.com/vi/WviHsoz8yHk/0.jpg)](https://www.youtube.com/watch?v=WviHsoz8yHk)
 
 
 ## Create a mechanical turk requester account
