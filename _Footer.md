@@ -1,1 +1,1 @@
-[Go to frontpage](Home.md)
+[Go to frontpage](https://github.com/kschuler/turkAGL/wiki)
