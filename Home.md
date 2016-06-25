@@ -19,12 +19,7 @@ Beyond these basics things, you may also want to:
 7. [Run your experiment on a server](Run your experiment on a server)
 
 
-Welcome to the turkAGL wiki!
-- [What is turkAGL and how can it help you?](#)
-- [Getting started](#)
-  - [Create an AWS account](#)
-  - [Become a mechanical turk requester](#)
-  - [Create a psiturk secure ad server account](#)
+
   - [Install psiturk](Install psiturk)
 - [Configure psiturk for your experiment](#)
   - [Setup `psiturkconfig` with psiturk and AWS access keys](#)
