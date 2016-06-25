@@ -10,11 +10,11 @@ Amazon Mechanical Turk is service of Amazon Web Services (AWS).  In order to use
 1. Visit [aws.amazon.com](http://aws.amazon.com/) and select the sign-up button.
 2. Follow the online instructions
 
-##### A few notes
+##### Important notes:
 - You must use the same email and password for both your AWS account and your Amazon Mechanical Turk requester account
 - You can select the "basic (free)" support plan 
 
-##### Watch a video on how to do this
+##### Watch a video on how to do this:
 For more detailed instructions, watch the AWS video on how to create an AWS account here:
 
 [![](https://img.youtube.com/vi/WviHsoz8yHk/0.jpg)](https://www.youtube.com/watch?v=WviHsoz8yHk)
