@@ -5,6 +5,14 @@ Before you can run experiments on mechanical turk, you need to:
 3. [Create a psiturk secure ad server account](#Create-a-psiturk-secure-ad-server-account)
 
 ## Create an AWS account
+Amazon Mechanical Turk is service of Amazon Web Services (AWS).  In order to use any service of AWS, you must create an AWS account. To create an account:
+
+1. Visit [aws.amazon.com](http://aws.amazon.com/) and select **Create an account**
+2. Follow the online instructions
+
+**Note: You must use the same email and password for both your AWS account and your Amazon Mechanical Turk requester account**
+
+
 
 [![](https://img.youtube.com/vi/WviHsoz8yHk/0.jpg)](https://www.youtube.com/watch?v=WviHsoz8yHk)
 
