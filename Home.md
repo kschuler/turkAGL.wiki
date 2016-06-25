@@ -4,7 +4,7 @@ Welcome to the turkAGL wiki!
   - [Create an AWS account](#)
   - [Become a mechanical turk requester](#)
   - [Create a psiturk secure ad server account](#)
-  - [Download psiturk](#)
+  - [Install psiturk](#Install-psiturk)
 - [Configure psiturk for your experiment](#)
   - [Setup `psiturkconfig` with psiturk and AWS access keys](#)
   - [Download an experiment template to work from](#)
