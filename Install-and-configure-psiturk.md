@@ -8,7 +8,8 @@ Before you can install psiTurk on OSX, you need to install a C complier.  Instal
 ```
 xcode-select --install
 ```
-If you receive the error message below, this means you already have XCode installed and can proceed to the installation options.
+If you receive the error message below, this means you already have XCode installed and can proceed to the installation options.  
+
 ![](https://www.dropbox.com/s/mes8s8n0xunr0k3/Screenshot%202016-06-27%2012.48.51.png?dl=1)
 
 There are a number of ways to install psiTurk on your local machine.  Here are the two ways I recommend for OSX:
