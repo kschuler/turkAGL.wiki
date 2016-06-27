@@ -48,4 +48,4 @@ credentials (email address and password) as the AWS account** that you created a
 2. Click on **Sign up in 1 step**
 3. Click on **Request an invite**
 ![](https://www.dropbox.com/s/xxcgs118ksrb736/Screenshot%202016-06-27%2010.40.46.png?dl=1)
-4. Fill out the form (including the invite code your received)
+4. Fill out the form (including the invite code you received)
