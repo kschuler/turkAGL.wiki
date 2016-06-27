@@ -43,11 +43,18 @@ credentials (email address and password) as the AWS account** that you created a
 4. Follow the prompts to complete your Requester account registration.
 
 ## Create a psiTurk Secure Ad Server account
-When you run experiments on 
+The psiTurk Secure Ad Server allows you to post your experiment's ad (kind of like a recruitment flyer for the internet) to mechanical turk.  The following screenshot is taken from [https://psiturk.org/ad_server/](https://psiturk.org/ad_server/) and describes the purpose of the Secure Ad Server.
+
+![](https://www.dropbox.com/s/7ppkseh4onceii4/Screenshot%202016-06-27%2010.47.07.png?dl=1)
+
+To create a psiTurk Secure Ad Server account:
+
 1. Visit [https://psiturk.org/login](https://psiturk.org/login)
 2. Click the **Sign up in 1 step!** link
 3. Click on **Request an invite**
 4. Fill out the form (including the invite code you received)
   ![](https://www.dropbox.com/s/xxcgs118ksrb736/Screenshot%202016-06-27%2010.40.46.png?dl=1)
-5. On your dashboard 
 
+To retrieve your psiTurk Secure Ad Server security keys:
+
+1. https://psiturk.org/ad_server/
