@@ -1,7 +1,7 @@
 # Welcome to the turkAGL Wiki
 
 ## What is turkAGL
-In the Newport Lab, we frequently want to run artificial grammar learning experiments on Amazon Mechanical Turk (mTurk).  However, doing so can be a confusing and challenging process.  The turkAGL is a library of artificial grammar learning experiment templates written by Katie Schuler.  The templates use [jsPsych](http://docs.jspsych.org/) (javascript library) to create frequent types of AGL experiments and [psiTurk](https://psiturk.org/) to run them on Amazon Mechanical Turk. The goal of this wiki is to provide step-by-step instructions for (1) how to modify a template for your own use and (2) how to get your experiment up and running on mTurk.
+In the Newport Lab, we frequently want to run artificial grammar learning experiments on Amazon Mechanical Turk (mTurk).  However, doing so can be a confusing and challenging process.  The turkAGL is a library of artificial grammar learning experiment templates written by [Katie Schuler](kathrynschuler.com).  The templates use [jsPsych](http://docs.jspsych.org/) (javascript library) to create frequent types of AGL experiments and [psiTurk](https://psiturk.org/) to run them on Amazon Mechanical Turk. The goal of this wiki is to provide step-by-step instructions for (1) how to modify a template for your own use and (2) how to get your experiment up and running on mTurk.
 
 - if you find a bug, please [create an issue](https://github.com/kschuler/turkAGL/issues)
 - if you need help, please post your question on the [google group]()
