@@ -46,6 +46,7 @@ credentials (email address and password) as the AWS account** that you created a
 
 1. Visit [https://psiturk.org/login](https://psiturk.org/login)
 2. Click on **Sign up in 1 step**
- ![](https://www.dropbox.com/s/ssawqrd94zsxejd/Screenshot%202016-06-27%2010.39.48.png?dl=1)
+![](https://www.dropbox.com/s/ssawqrd94zsxejd/Screenshot%202016-06-27%2010.39.48.png?dl=1)
 3. Click on **Request an invite**
- ![](https://www.dropbox.com/s/xxcgs118ksrb736/Screenshot%202016-06-27%2010.40.46.png?dl=1)
+![](https://www.dropbox.com/s/xxcgs118ksrb736/Screenshot%202016-06-27%2010.40.46.png?dl=1)
+4. Fill out the form (including the invite code your received)
