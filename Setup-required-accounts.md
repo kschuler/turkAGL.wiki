@@ -1,4 +1,4 @@
-Before you can run experiments on mechanical turk, you need to:
+Before you can run experiments on mechanical turk, you need to create accounts with three required services: AWS, mechanical turk requester, and psiturk secure ad server.  Instructions for creating each of these accounts are provided below.
 
 1. [Create an AWS account](#create-an-AWS-account)
 2. [Create a mechanical turk requester account](#create-a-mechanical-turk-requester-account)
@@ -20,9 +20,18 @@ For more detailed instructions, watch the AWS video on how to create an AWS acco
 
 [![](https://img.youtube.com/vi/WviHsoz8yHk/0.jpg)](https://www.youtube.com/watch?v=WviHsoz8yHk)
 
-##### Get your security credentials
+##### Get your AWS security credentials
 
-Do this
+AWS uses two security keys to protect your data, an access key ID (like a username) and a secret access key (like a password).  To access AWS via psiturk, you will need to configure psiturk with these security keys (a later step in the process).  To access your security keys:
+
+1. Sign-in to AWS at  [http://aws.amazon.com/security-credentials]([http://aws.amazon.com/security-credentials)
+2. Select **Continue to Security Credentials**
+
+![](https://www.dropbox.com/s/b2cs9b71lckv0yk/aws-security-keys.png?dl=0)
+
+3. Select the **Create New Access Key** button
+4. In **Create Access Key** choose **Download Key File**
+  - You're security keys will be automatically downloaded into a file called `rootkey.csv'.  Save this file in a secure place.  You will retrieve your access keys from it in a later step.
 
 ## Create a mechanical turk requester account
 
