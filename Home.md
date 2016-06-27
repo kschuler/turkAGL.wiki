@@ -13,6 +13,7 @@ You need to do five basic things to run a jsPsych experiment on mechanical turk 
 4. [Modify the main experiment template](Modify the main experiment template)
 5. [Run your experiment](Run your experiment)
   Beyond these basics things, you may also want to:
+
 6. [Retrieve your data](Retrieve your data)
 7. [Run your experiment on a server](Run your experiment on a server)
 
