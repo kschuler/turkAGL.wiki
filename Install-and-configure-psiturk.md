@@ -46,5 +46,14 @@ To leave the conda environment, type
 source deactivate
 ```
 
-## Configure psiturk
+## Configure psiTurk
 
+Before you can use psiTurk on your local machine, you need to provide your psiTurk installation with your security credentials for both your AWS account and your psiTurk Secure Ad Server account.  You created these accounts in the [previous step](Setup required accounts). 
+
+To do this, open your psiTurk global configuration file by typing
+```
+open ~/.psiturkconfig
+```
+A text file will open that looks something like this:
+
+![](https://www.dropbox.com/s/aja3a4zafgzq3wz/Screenshot%202016-06-27%2013.13.01.png?dl=1)
