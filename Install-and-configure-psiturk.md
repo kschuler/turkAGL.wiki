@@ -28,7 +28,7 @@ See the [psiTurk documentation](http://psiturk.readthedocs.io/en/latest/install.
 ### Install psiTurk into a conda environment
 I install psiTurk on my machines in a conda environment.  These instructions assume that you use miniconda as your python distribution. Before you can follow these instructions you must install miniconda.  For instructions on how to do that, visit [guide.kathrynschuler.com/computer-setup](http://guide.kathrynschuler.com/tools/computer-setup.html#get-minconda).
 
- Create a new conda environment named psiturk
+ Create a new conda environment named psiturk and give it the pip package
 ```
 conda create --name psiturk pip
 ```
