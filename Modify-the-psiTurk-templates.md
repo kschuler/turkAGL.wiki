@@ -1,5 +1,8 @@
 The next step is to modify the psiTurk templates for use with your experiment.  
 
+1. Anatomy of a psiTurk project
+2. Modifying the psiTurk templates
+
 Here are the files that every psiTurk experiment comes with and what they are
 
 ![](https://www.dropbox.com/s/uhvj6l9jalpxzgv/Screenshot%202016-06-27%2013.36.05.png?dl=1)
@@ -8,3 +11,4 @@ Here are the files that every psiTurk experiment comes with and what they are
 
 1. config.txt
 2. 
+
