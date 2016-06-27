@@ -34,6 +34,7 @@ AWS uses two security keys to protect your data: an access key ID (kind of like 
 ## Create an Amazon Mechanical Turk Requester account
 Before you can run your experiments on Amazon Mechanical Turk, you must have a Requester
 account. To create and register a Requester account: 
+
 1. Visit [https://requester.mturk.com](https://requester.mturk.com)
 2. Click **Create an Account**.
 3. Enter your email address.
