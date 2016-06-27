@@ -26,7 +26,7 @@ AWS uses two security keys to protect your data, an access key ID (like a userna
 
 1. Sign-in to AWS at  [http://aws.amazon.com/security-credentials]([http://aws.amazon.com/security-credentials)
 2. Select **Continue to Security Credentials**
-  - ![](https://www.dropbox.com/s/b2cs9b71lckv0yk/aws-security-keys.png?dl=1)
+   ![](https://www.dropbox.com/s/b2cs9b71lckv0yk/aws-security-keys.png?dl=1)
 3. Select the **Create New Access Key** button
 4. In **Create Access Key** choose **Download Key File**
   - You're security keys will be automatically downloaded into a file called `rootkey.csv'.  Save this file in a secure place.  You will retrieve your access keys from it in a later step.
