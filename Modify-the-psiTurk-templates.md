@@ -12,3 +12,7 @@ Here are the files that every psiTurk experiment comes with and what they are
 1. config.txt
 2. 
 
+# Modifying the psiTurk templates
+1. Modify `config.txt'
+2. 
+## Modify `config.txt`
