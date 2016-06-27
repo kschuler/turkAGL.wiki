@@ -17,14 +17,14 @@ xcode-select --install
 If you receive the error message below, this means you already have XCode installed and can proceed to the installation options.
 ![](https://www.dropbox.com/s/mes8s8n0xunr0k3/Screenshot%202016-06-27%2012.48.51.png?dl=1)
 
-#### Install psiTurk into default python
+### Install psiTurk into default python
 The simplest way to get psiTurk up and running is to just run:  
 ```
 sudo pip install git+git://github.com/NYUCCL/psiTurk.git@master
 ```
 See the [psiTurk documentation](http://psiturk.readthedocs.io/en/latest/install.html#installation-requirements) for updated installation instructions and troubleshooting tips.
 
-#### Install psiTurk into a conda environment
+### Install psiTurk into a conda environment
 I install psiTurk on my machines in a conda environment.  These instructions assume that you use miniconda as your python distribution. Before you can follow these instructions you must install miniconda.  For instructions on how to do that, visit [guide.kathrynschuler.com/computer-setup](http://guide.kathrynschuler.com/tools/computer-setup.html#get-minconda).
 
  Create a new conda environment named psiturk
