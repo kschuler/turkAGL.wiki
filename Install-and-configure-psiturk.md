@@ -57,3 +57,10 @@ open ~/.psiturkconfig
 A text file will open that looks something like this:
 
 ![](https://www.dropbox.com/s/aja3a4zafgzq3wz/Screenshot%202016-06-27%2013.13.01.png?dl=1)
+
+1. Enter your AWS access key and secret access key after the appropriate equals sign.
+2. Enter your psiTurk access key and secret access key after the appropriate equals sign.
+3. Save and close the file.
+
+## Install and configure psiTurk complete!
+You have completed the second step in running experiments on mechanical turk!  Go on to [Step 3: Modify the psiTurk templates](Modify the psiTurk templates) or return to the [main wiki page](Home) to continue to the next steps.
