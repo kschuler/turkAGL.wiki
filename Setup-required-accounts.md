@@ -29,7 +29,7 @@ AWS uses two security keys to protect your data: an access key ID (kind of like 
    ![](https://www.dropbox.com/s/b2cs9b71lckv0yk/aws-security-keys.png?dl=1)
 3. Select the **Create New Access Key** button
 4. In **Create Access Key** choose **Download Key File**
-  - You're security keys will be automatically downloaded into a file called `rootkey.csv'.  Save this file in a secure place.  You will retrieve your access keys from it in a later step.
+  - You're security keys will be automatically downloaded into a file called `rootkey.csv`.  Save this file in a secure place.  You will retrieve your access keys from it in a later step.
 
 
 ## Create a mechanical turk requester account
