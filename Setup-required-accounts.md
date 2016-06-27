@@ -22,7 +22,7 @@ For more detailed instructions, watch the AWS video on how to create an AWS acco
 
 ##### Get your AWS security credentials
 
-AWS uses two security keys to protect your data, an access key ID (like a username) and a secret access key (like a password).  To access AWS via psiturk, you will need to configure psiturk with these security keys (a later step in the process).  To access your security keys:
+AWS uses two security keys to protect your data: an access key ID (kind of like a username) and a secret access key (kind of like a password).  To access AWS via psiturk, you will need to configure psiturk with these security keys in [step 2](Install and configure psiturk).  To access your security keys:
 
 1. Sign-in to AWS at  [http://aws.amazon.com/security-credentials]([http://aws.amazon.com/security-credentials)
 2. Select **Continue to Security Credentials**
