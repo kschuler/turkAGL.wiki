@@ -4,7 +4,7 @@ To get psiTurk up and running on your local computer, you need to do two things:
 2. [Configure psiTurk](#configure-psiturk)
 
 ## Install psiturk
-psiTurk requires a C complier so OSX users will need to download the XCode C complier. Before installing psiTurk, install the XCode C complier via the terminal by typing the command:
+Before you can install psiTurk on OSX, you need to install a C complier.  Install the XCode C complier via the terminal by typing the command:
 ```
 xcode-select --install
 ```
