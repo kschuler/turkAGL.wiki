@@ -23,10 +23,11 @@ The simplest way to get psiTurk up and running is to just run:
 ```
 sudo pip install git+git://github.com/NYUCCL/psiTurk.git@master
 ```
+
 See the [psiTurk documentation](http://psiturk.readthedocs.io/en/latest/install.html#installation-requirements) for updated installation instructions and troubleshooting tips.
 
 ### Install psiTurk into a conda environment
-I install psiTurk on my machines in a conda environment.  These instructions assume that you use miniconda as your python distribution. Before you can follow these instructions you must install miniconda.  For instructions on how to do that, visit [guide.kathrynschuler.com/computer-setup](http://guide.kathrynschuler.com/tools/computer-setup.html#get-minconda).
+I install psiTurk on my machines into a conda environment, which is kind of like a virtual environment.  These instructions assume that you use miniconda as your python distribution. Before you can follow these instructions you must install miniconda.  For instructions on how to do that, visit [guide.kathrynschuler.com/computer-setup](http://guide.kathrynschuler.com/tools/computer-setup.html#get-minconda).
 
  Create a new conda environment named psiturk and give it the pip package
 ```
@@ -40,5 +41,10 @@ Install the latest stable version of psiturk into that environment.
 ```
 sudo pip install git+git://github.com/NYUCCL/psiTurk.git@master
 ```
+To leave the conda environment, type 
+```
+source deactivate
+```
 
 ## Configure psiturk
+
