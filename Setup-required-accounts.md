@@ -61,5 +61,5 @@ To retrieve your psiTurk Secure Ad Server security keys:
 2. Click on **API Keys** in the sidebar of your dashboard
   ![](https://www.dropbox.com/s/aaik53wlkufegyp/Screenshot%202016-06-27%2010.44.35.png?dl=1)
 
-## Next step
+## Setup required accounts complete!
 You have completed the first step in running experiments on mechanical turk!  Go on to [Step 2: Install and configure psiTurk](Install and configure psiTurk) or return to the [main wiki page](Home).
