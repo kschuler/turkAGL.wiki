@@ -1,8 +1,8 @@
-Before you can run experiments on mechanical turk, you need to create accounts with three required services: AWS, mechanical turk requester, and psiturk secure ad server.  Instructions for creating each of these accounts are provided below.
+Before you can run experiments on Amazon Mechanical Turk with psiturk, you need to create accounts with three required services: Amazon Web Services, Amazon Mechanical Turk Requester, and psiturk Secure Ad Server.  Instructions for creating each of these accounts are provided below.
 
 1. [Create an AWS account](#create-an-AWS-account)
-2. [Create a mechanical turk requester account](#create-a-mechanical-turk-requester-account)
-3. [Create a psiturk secure ad server account](#create-a-psiturk-secure-ad-server-account)
+2. [Create an Amazon Mechanical Turk Requester account](#create-an-amazon-mechanical-turk-requester-account)
+3. [Create a psiturk Secure Ad Server account](#create-a-psiturk-secure-ad-server-account)
 
 ## Create an AWS account
 Amazon Mechanical Turk is service of Amazon Web Services (AWS).  In order to use any service of AWS, you must create an AWS account. To create an account:
@@ -31,7 +31,7 @@ AWS uses two security keys to protect your data: an access key ID (kind of like 
   - You're security keys will be automatically downloaded into a file called `rootkey.csv`.  Save this file in a secure place.  You will retrieve your access keys from it in [step 2](Install and configure psiturk).
 
 
-## Create a mechanical turk requester account
+## Create an Amazon Mechanical Turk Requester account
 
 
-## Create a psiturk secure ad server account
+## Create a psiturk Secure Ad Server account
