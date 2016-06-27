@@ -1,0 +1,10 @@
+The next step is to modify the psiTurk templates for use with your experiment.  
+
+Here are the files that every psiTurk experiment comes with and what they are
+
+![](https://www.dropbox.com/s/uhvj6l9jalpxzgv/Screenshot%202016-06-27%2013.36.05.png?dl=1)
+![](https://www.dropbox.com/s/jm655gtyfds2o84/Screenshot%202016-06-27%2013.36.36.png?dl=1)
+![](https://www.dropbox.com/s/q8hrzbr527rep9a/Screenshot%202016-06-27%2013.36.53.png?dl=1)
+
+1. config.txt
+2. 
