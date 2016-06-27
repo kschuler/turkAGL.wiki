@@ -1,7 +1,7 @@
 The next step is to modify the psiTurk templates for use with your experiment.  
 
-1. Anatomy of a psiTurk project
-2. Modifying the psiTurk templates
+1. [Anatomy of a psiTurk project](#anatomy-of-a-psiturk-project)
+2. [Modifying the psiTurk templates](#modifying-the-psiturk-templates)
 
 # Anatomy of a psiTurk project
 Here are the files that every psiTurk experiment comes with and what they are
