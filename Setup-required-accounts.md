@@ -52,9 +52,12 @@ To create a psiTurk Secure Ad Server account:
 1. Visit [https://psiturk.org/login](https://psiturk.org/login)
 2. Click the **Sign up in 1 step!** link
 3. Click on **Request an invite**
-4. Fill out the form (including the invite code you received)
+4. Fill out the form (including the invite code you received via email)
   ![](https://www.dropbox.com/s/xxcgs118ksrb736/Screenshot%202016-06-27%2010.40.46.png?dl=1)
 
 To retrieve your psiTurk Secure Ad Server security keys:
 
-1. https://psiturk.org/ad_server/
+1. Login to your account at [https://psiturk.org/login](https://psiturk.org/login)
+2. Click on **API Keys** in the sidebar of your dashboard
+  ![](https://www.dropbox.com/s/aaik53wlkufegyp/Screenshot%202016-06-27%2010.44.35.png?dl=1)
+
