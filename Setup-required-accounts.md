@@ -38,8 +38,8 @@ Before you can run your experiments on Amazon Mechanical Turk, you must have an 
 2. Click **Create an Account**
     ![](https://www.dropbox.com/s/9cfx5nar1uyw3qg/amt-requester-accnt.png?dl=1)
 3. Enter your email address
-  - **Important: Your Amazon Mechanical Turk Requester account must be created using the same
-credentials (email address and password) as the AWS account that you created above**
+  - **Important Notes:** Your Amazon Mechanical Turk Requester account must be created using the same
+credentials (email address and password) as the AWS account that you created above
 4. Follow the prompts to complete your Requester account registration.
 
 ## Create a psiturk Secure Ad Server account
