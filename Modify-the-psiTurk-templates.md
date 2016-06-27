@@ -14,7 +14,12 @@ Here are the files that every psiTurk experiment comes with and what they are
 2. 
 
 # Modifying the psiTurk templates
-1. Modify `config.txt'
-2. Modify ``
+1. `config.txt'
+2. `ad.html`
+3. `consent.html`
+4. `complete.html`
+5. `default.html`
+6. `error.html`
+7. `thanks.html`
 
-## Modify `config.txt`
+## `config.txt`
