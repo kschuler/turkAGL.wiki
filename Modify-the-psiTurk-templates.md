@@ -73,3 +73,6 @@ We can take a closer look inside the `templates` folder to see exactly what it c
 
 ## `ad.html`
 ![](https://www.dropbox.com/s/0x92tteqrmievqe/Screenshot%202016-07-06%2009.00.45.png?dl=1)
+
+## `consent.html`
+![](https://www.dropbox.com/s/c9rj00myflheoyw/Screenshot%202016-07-06%2009.02.15.png?dl=1)
