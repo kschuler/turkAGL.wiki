@@ -34,9 +34,11 @@ We can take a closer look inside the `static` folder to see exactly what it cont
 - `lib`
  - a folder containing all of the external javascript libraries needed by psiTurk.
 - `stimuli`
- - a folder containing all of the stimuli that will be used by your experiment.  (This is the only folder in the `static` folder that you need to make changes to.
+ - a folder containing all of the stimuli that will be used by your experiment.  
 
+With the exception of the `stimuli` folder, you will not need to make changes to anything in the `static` folder.
 
+We can take a closer look inside the `templates` folder to see exactly what it contains.
 ![](https://www.dropbox.com/s/q8hrzbr527rep9a/Screenshot%202016-06-27%2013.36.53.png?dl=1)
 
 
