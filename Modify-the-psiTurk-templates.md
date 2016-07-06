@@ -76,3 +76,6 @@ We can take a closer look inside the `templates` folder to see exactly what it c
 
 ## `consent.html`
 ![](https://www.dropbox.com/s/c9rj00myflheoyw/Screenshot%202016-07-06%2009.02.15.png?dl=1)
+
+## `complete.html`
+![](https://www.dropbox.com/s/pncn2lcl92583gi/Screenshot%202016-07-06%2009.04.36.png?dl=1)
