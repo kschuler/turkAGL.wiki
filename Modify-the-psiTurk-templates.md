@@ -10,7 +10,8 @@ Every turkAGL experiment template is a psiTurk project.  When you open a psiTurk
 
 Each of these files and folders contains important aspects of your psiTurk experiment.
 
-- `config.txt` - a local configuration file that contains the unique settings for an individual experiment.
+- `config.txt`
+ - a local configuration file that contains the unique settings for an individual experiment.
 - `participants.db` - psiTurk will create this SQLLite database (if you do not already see it in your folder) for storing data
 - `server.log` - psiTurk creates a server process log the first time you run the server.  It contains error messages and warnings (the psiTurk web server process will not print to the Terminal).
 - `static` - a folder that holds files which are not dynamically altered by the psiTurk server (e.g. images, fonts, javascript libraries, css sheets, etc)
