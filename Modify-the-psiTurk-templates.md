@@ -10,11 +10,11 @@ Every turkAGL experiment template is a psiTurk project.  When you open a psiTurk
 
 Each of these files and folders contains important aspects of your psiTurk experiment.
 
-1. `config.txt` file: 
-2. `participants.db` file:
-3. `server.log` file:
-4. `static` folder:
-5. `templates` folder:
+- `config.txt` file: 
+- `participants.db` file:
+- `server.log` file:
+- `static` folder:
+- `templates` folder:
 
 ![](https://www.dropbox.com/s/jm655gtyfds2o84/Screenshot%202016-06-27%2013.36.36.png?dl=1)
 ![](https://www.dropbox.com/s/q8hrzbr527rep9a/Screenshot%202016-06-27%2013.36.53.png?dl=1)
