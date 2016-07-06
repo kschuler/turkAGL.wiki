@@ -1,4 +1,4 @@
-The next step is to modify the psiTurk templates for use with your experiment.  
+The next step is to modify the psiTurk templates for use with your experiment. When you open a template, there are a large number of files and folders. Each of these files and folders are described in [Anatomy of a psiTurk project](#anatomy-of-a-psiturk-project).  Only a small number of these files and folders need to be changed to customize your experiment.  [Modifying the psiTurk templates](#modifying-the-psiturk-templates) covers how to changed these selected files and folders for use with your experiment.
 
 1. [Anatomy of a psiTurk project](#anatomy-of-a-psiturk-project)
 2. [Modifying the psiTurk templates](#modifying-the-psiturk-templates)
