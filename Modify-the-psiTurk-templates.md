@@ -8,7 +8,7 @@ Every turkAGL experiment template is a psiTurk project.  When you open a psiTurk
 
 ![](https://www.dropbox.com/s/uhvj6l9jalpxzgv/Screenshot%202016-06-27%2013.36.05.png?dl=1)
 
-Each of these files and folders contains important aspects of your psiTurk experiment.
+Each of these files and folders contains important aspects of your psiTurk experiment, described here:
 
 - `config.txt`
  - a local configuration file that contains the unique settings for an individual experiment.
@@ -21,7 +21,22 @@ Each of these files and folders contains important aspects of your psiTurk exper
 - `templates` 
  - a folder that holds the HTML templates for different parts of your experiment, which are dynamically updated by the psiTurk server.
 
+We can take a closer look inside the `static` folder to see exactly what it contains.
 ![](https://www.dropbox.com/s/jm655gtyfds2o84/Screenshot%202016-06-27%2013.36.36.png?dl=1)
+- `css` 
+ - a folder containing the `css` style-sheets that describe how the HTML should be presented (e.g. layout, color, font, etc)
+- `favicon.ico`
+ - the little icon that appears next to the URL in the browser window.
+- `fonts`
+ - a folder containing the fonts that are used.
+- `js`
+ - a folder containing the javascript libraries required for the experiment.  `util.js` are some functions that support psiTurk and `jsPsych` is the javascript library for building psychology experiments.
+- `lib`
+ - a folder containing all of the external javascript libraries needed by psiTurk.
+- `stimuli`
+ - a folder containing all of the stimuli that will be used by your experiment.  (This is the only folder in the `static` folder that you need to make changes to.
+
+
 ![](https://www.dropbox.com/s/q8hrzbr527rep9a/Screenshot%202016-06-27%2013.36.53.png?dl=1)
 
 
