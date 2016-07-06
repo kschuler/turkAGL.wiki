@@ -44,6 +44,17 @@ With the exception of the `stimuli` folder, you will not need to make changes to
 We can take a closer look inside the `templates` folder to see exactly what it contains.
 ![](https://www.dropbox.com/s/q8hrzbr527rep9a/Screenshot%202016-06-27%2013.36.53.png?dl=1)
 
+- `ad.html` 
+ - contains the HTML text for your experiment advertisement. This gets automatically uploaded to the psiTurk Secure Ad Server.  It is the very first thing participants see when they view or accept your experiment. 
+- `complete.html` 
+ - the HTML file that completes the HIT and displays a 'complete' message.
+- `consent.html`
+ - the HTML file containing a link to your informed consent form.
+- `default.html`
+ - an HTML file that redirects someone to your ad if they access the top-level route (e.g. [http://myserver.edu:PORT/]())
+- `error.html`
+- `exp.html`
+- `thanks.html`
 
 
 # Modifying the psiTurk templates
