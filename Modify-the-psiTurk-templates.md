@@ -53,8 +53,11 @@ We can take a closer look inside the `templates` folder to see exactly what it c
 - `default.html`
  - an HTML file that redirects someone to your ad if they access the top-level route (e.g. [http://myserver.edu:PORT/]())
 - `error.html`
+ - an HTML file that handles the errors that can occur during an experiment, and what is displayed to the participant in the event of an error.
 - `exp.html`
-- `thanks.html`
+ - the experiment itself! (a self-contained file will all of the experiment HTML and javascript)
+- `thanks.html` 
+ - a debriefing HTML file that appears after the experiment is complete.
 
 
 # Modifying the psiTurk templates
