@@ -13,9 +13,9 @@ Each of these files and folders contains important aspects of your psiTurk exper
 - `config.txt`
  - a local configuration file that contains the unique settings for an individual experiment.
 - `participants.db` 
- - psiTurk will create this SQLLite database (if you do not already see it in your folder) for storing data
+ - a SQLLite database created by psiTurk for storing data (automatically created the first time you run)
 - `server.log` 
- - psiTurk creates a server process log the first time you run the server.  It contains error messages and warnings (the psiTurk web server process will not print to the Terminal).
+ - a sever process log created by psiTurk the first time you run the server.  It contains error messages and warnings (the psiTurk web server process will not print to the Terminal).
 - `static` 
  - a folder that holds files which are not dynamically altered by the psiTurk server (e.g. images, fonts, javascript libraries, css sheets, etc)
 - `templates` 
