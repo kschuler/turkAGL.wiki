@@ -22,7 +22,7 @@ Each of these files and folders contains important aspects of your psiTurk exper
 - `templates` 
  - a folder that holds the HTML templates for different parts of your experiment, which are dynamically updated by the psiTurk server.
 
-### What is inside the `static` folder
+### Inside the `static` folder
 We can take a closer look inside the `static` folder to see exactly what it contains.
 ![](https://www.dropbox.com/s/jm655gtyfds2o84/Screenshot%202016-06-27%2013.36.36.png?dl=1)
 - `css` 
@@ -40,7 +40,7 @@ We can take a closer look inside the `static` folder to see exactly what it cont
 
 With the exception of the `stimuli` folder, you will not need to make changes to anything in the `static` folder.
 
-### What is inside the `templates` folder
+### Inside the `templates` folder
 We can take a closer look inside the `templates` folder to see exactly what it contains.
 ![](https://www.dropbox.com/s/q8hrzbr527rep9a/Screenshot%202016-06-27%2013.36.53.png?dl=1)
 
