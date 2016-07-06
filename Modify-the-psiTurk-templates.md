@@ -70,3 +70,6 @@ We can take a closer look inside the `templates` folder to see exactly what it c
 7. `thanks.html`
 
 ## `config.txt`
+
+## `ad.html`
+![](https://www.dropbox.com/s/0x92tteqrmievqe/Screenshot%202016-07-06%2009.00.45.png?dl=1)
