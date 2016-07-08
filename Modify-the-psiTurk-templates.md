@@ -74,7 +74,11 @@ We can take a closer look inside the `templates` folder to see exactly what it c
 ## `config.txt`
 
 ## `ad.html`
+The first thing that workers will see is your ad, which is contained in `ad.html`.  `ad.html` is actually two separate ads.  The first ad is a "call for participants", which is kind of like a flyer.  It describes who is doing the experiment and what the experiment will entail, including how many minutes it will take and how much the workers can expect to be paid.  The "call for participants" in all experiment templates looks exactly like this screenshot.
 ![](https://www.dropbox.com/s/6vmxlz58ixyd5mo/Screenshot%202016-07-08%2008.58.22.png?dl=1)
+To change the text in the "call for participants", you can modify lines 166 to 182 in `ad.html`.  You should modify this text to reflect what you want your participants to see.
+![](https://www.dropbox.com/s/rweoxtnts1gbqkb/Screenshot%202016-07-08%2009.16.25.png?dl=1)
+
 ![](https://www.dropbox.com/s/5r9damem2mysq82/Screenshot%202016-07-08%2008.58.35.png?dl=1)
 ## `consent.html`
 ![](https://www.dropbox.com/s/c9rj00myflheoyw/Screenshot%202016-07-06%2009.02.15.png?dl=1)
