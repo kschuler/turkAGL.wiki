@@ -74,7 +74,10 @@ We can take a closer look inside the `templates` folder to see exactly what it c
 ## `config.txt`
 
 ## `ad.html`
-The first thing that workers will see is your ad, which is contained in `ad.html`.  `ad.html` is actually two separate ads.  The first ad is a "call for participants", which is kind of like a flyer.  It describes who is doing the experiment and what the experiment will entail, including how many minutes it will take and how much the workers can expect to be paid. Once workers click the 'Accept HIT' button, they will see the second ad "thank you for accepting this HIT!"   
+The first thing that workers will see is your ad, which is contained in `ad.html`.  `ad.html` is actually two separate ads.  The first ad is a "call for participants", which is kind of like a flyer.  It describes who is doing the experiment and what the experiment will entail, including how many minutes it will take and how much the workers can expect to be paid. Once workers click the 'Accept HIT' button, they will see the second ad "thank you for accepting this HIT!"  
+
+- [Modify Call for participants](#modify-call-for-participants)
+- [Modify Thank you for accepting this HIT!](#modify-thank-you-for-accepting-this-hit!) 
 
 ### Modify Call for participants
 
