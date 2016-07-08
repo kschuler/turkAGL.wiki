@@ -74,16 +74,16 @@ We can take a closer look inside the `templates` folder to see exactly what it c
 ## `config.txt`
 
 ## `ad.html`
-The first thing that workers will see is your ad, which is contained in `ad.html`.  `ad.html` is actually two separate ads.  The first ad is a "call for participants", which is kind of like a flyer.  It describes who is doing the experiment and what the experiment will entail, including how many minutes it will take and how much the workers can expect to be paid. Once workers click the 'Accept HIT' button, they will see the second ad "thank you for accepting this HIT!"  
+The first thing that workers will see is your ad, which is contained in `ad.html`.  `ad.html` is actually two separate ads.  The first ad is a "Call for participants", which is kind of like a flyer.  It describes who is doing the experiment and what the experiment will entail, including how many minutes it will take and how much the workers can expect to be paid. The second ad is a "Thank you for accepting this HIT!", which allows workers to begin the experiment or to return the HIT if they wish to.  You MUST edit the "Call for participants" portion of `ad.html` to reflect your experiment.  Editing the "Thank you for accepting this HIT!" portion of `ad.html` is optional.
 
 - [Modify Call for participants](#modify-call-for-participants)
-- [Modify Thank you for accepting this HIT!](#modify-thank-you-for-accepting-this-hit!) 
+- [Modify Thank you for accepting this HIT!](#modify-thank-you-for-accepting-this-hit) 
 
 ### Modify Call for participants
 
-The "call for participants" in all experiment templates looks exactly like this screenshot.
+When workers see the "Call for participants", it looks exactly like the screenshot below.  All experiment templates contain the exact same placeholder text (shown in the screenshot) for the "Call to participants". You must change this text in `ad.html` to reflect your experiment.
 ![](https://www.dropbox.com/s/6vmxlz58ixyd5mo/Screenshot%202016-07-08%2008.58.22.png?dl=1)
-To change the text in the "call for participants", you can modify lines 166 to 182 in `ad.html`.  You should modify this text to reflect what you want your participants to see.
+To change the text in the "Call for participants", you can modify lines 166 to 182 in `ad.html`.  You should modify this text to reflect the text that you want your participants to see.
 ![](https://www.dropbox.com/s/rweoxtnts1gbqkb/Screenshot%202016-07-08%2009.16.25.png?dl=1)
 ### Modify Thank you for accepting this HIT!
 ![](https://www.dropbox.com/s/5r9damem2mysq82/Screenshot%202016-07-08%2008.58.35.png?dl=1)
