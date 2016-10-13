@@ -57,7 +57,7 @@ We can take a closer look inside the `templates` folder to see exactly what it c
 - `error.html`
  - an HTML file that handles the errors that can occur during an experiment, and what is displayed to the participant in the event of an error.
 - `exp.html`
- - the experiment itself! (a self-contained file will all of the experiment HTML and javascript)
+ - the experiment itself! (a self-contained file with all of the experiment HTML and javascript)
 - `thanks.html` 
  - a debriefing HTML file that appears after the experiment is complete.
 
